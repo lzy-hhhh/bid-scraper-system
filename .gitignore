@@ -1,0 +1,37 @@
+# 爬取的数据和附件
+attachments/
+reports/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# 配置文件中的敏感信息（保留模板）
+config/email.json
+config/settings.json
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 虚拟环境
+venv/
+env/
+.env/
+
+# 测试文件
+测试.txt
