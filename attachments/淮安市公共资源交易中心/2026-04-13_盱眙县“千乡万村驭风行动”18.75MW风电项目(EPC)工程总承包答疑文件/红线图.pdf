@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>附件下载</title>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+
+<body>
+	<form id="download_form" method="post" enctype="multipart/form-data">
+	</form>
+	<script src="../../../frame/fui/js/cssboot.js"></script>
+	 <script src="../../../rest/resource/jsboot"></script>
+	<script type="text/javascript">
+		//<![CDATA[
+		var guid = Util.getUrlParams('attachGuid');
+		var flag = Util.getUrlParams('appUrlFlag');
+		var site = Util.getUrlParams('siteGuid');
+		var verificationCode = Util.getUrlParams('verificationCode');
+		var verificationGuid = Util.getUrlParams('verificationGuid');
+		var form = document.getElementById('download_form');
+		form.action = "ztbAttachDownloadAction.action?cmd=getContent&attachGuid="
+				+ guid + "&appUrlFlag=" + flag + "&siteGuid=" + site+"&verificationCode="+verificationCode+"&verificationGuid="+verificationGuid;
+		form.submit();
+		//]]>
+	</script>
+</body>
+
+</html>

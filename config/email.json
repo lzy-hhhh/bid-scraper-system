@@ -1,0 +1,10 @@
+{
+  "smtp_host": "smtp.qq.com",
+  "smtp_port": 465,
+  "use_ssl": true,
+  "username": "3141909340@qq.com",
+  "password": "jkqzmnbfhfqbddah",
+  "from_email": "3141909340@qq.com",
+  "from_name": "招标监控",
+  "default_to": "3141909340@qq.com"
+}

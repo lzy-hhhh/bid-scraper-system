@@ -1,0 +1,29 @@
+{
+  "keywords": [
+    "基建",
+    "技改",
+    "检修",
+    "抢修",
+    "服务",
+    "施工承包",
+    "总承包",
+    "开关柜",
+    "环网柜",
+    "接入箱",
+    "户外箱",
+    "断路器",
+    "电子",
+    "产品",
+    "智能终端",
+    "桥架",
+    "电缆"
+  ],
+  "output_dir": "C:/Users/a/.claude/skills/bid-scraper-system/reports",
+  "api_config": {
+    "api_key": "sk-sp-1941e2289ec74c8ca2d3a6c7c2ad58d6",
+    "api_base": "https://coding.dashscope.aliyuncs.com/v1",
+    "model": "qwen3-coder-next",
+    "timeout_sec": 120,
+    "max_retries": 2
+  }
+}
